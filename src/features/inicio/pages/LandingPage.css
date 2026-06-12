@@ -1,0 +1,51 @@
+.landing-page {
+    min-height: 100vh;
+    padding: 2rem;
+    background-color: #f8f4ee;
+}
+
+.texto-landing {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.texto-landing h1 {
+    color: #5c3d2e;
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.texto-landing p {
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto 1.5rem;
+}
+
+.btn-ver-menu {
+    display: inline-block;
+    background: linear-gradient(135deg, #6f4e37, #4b2e1f);
+    color: white;
+    text-decoration: none;
+    padding: 0.9rem 2rem;
+    border-radius: 12px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease;
+}
+
+.btn-ver-menu:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+    color: white;
+}
+
+.hero-imagen {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.hero-imagen img {
+    width: 100%;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.1);
+}

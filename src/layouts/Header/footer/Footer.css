@@ -1,0 +1,11 @@
+.footer-cafe {
+    background-color: #4b2e1f;
+    color: #f8f4ee;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    font-size: 0.9rem;
+}
+
+.footer-cafe p {
+    margin: 0.2rem 0;
+}

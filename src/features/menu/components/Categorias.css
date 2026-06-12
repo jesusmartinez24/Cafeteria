@@ -1,0 +1,33 @@
+.categorias {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.categorias button {
+    background-color: #d6bfa7;
+    color: #4a2f1f;
+    border: none;
+    padding: 0.8rem 1.4rem;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.categorias button:hover {
+    background-color: #8b5e3c;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.categorias button:active {
+    transform: scale(0.95);
+}
+
+.categorias button.activa {
+    background-color: #8b5e3c;
+    color: white;
+}
